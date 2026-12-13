@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "geodash",
+  "version": "${version}",
+  "name": "GeoDash",
+  "description": "Geometry Dash dentro de Minecraft: /gd start",
+  "authors": ["Tú"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "main": ["com.example.geodash.GeoDash"] },
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "~1.21.11", "java": ">=21", "fabric-api": "*" }
+}
